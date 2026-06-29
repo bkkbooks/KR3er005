@@ -1,0 +1,148 @@
+canonical_identifier: bkk:krp/KR3er005/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3er005/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 韓氏醫通
+  identifiers:
+    krp: KR3er005
+  tags:
+    kr-categories: KR3er
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er005.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3er005_000-jc.yaml, hash: 'sha256:55ac0d37b1177b32d989bc7076849d1ab5dd8070f6648caa5aa1edc60d629ce8'}
+  - {seq: 1, filename: KR3er005_001-jc.yaml, hash: 'sha256:e284c317ed7ebd5766a720328086930adee40957f25a1088a0a55a2e7e469126'}
+  - {seq: 3, filename: KR3er005_003-jc.yaml, hash: 'sha256:6c884b4b18f3d95c09222e232d70beea989c2b59c83684a3e573f2a21181515e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3er005_000-jc.markers.yaml, hash: 'sha256:665aa3badf247a5eb1bc3365fb023886502594b6dd0a981cffede58dc9a321a0'}
+  - {seq: 1, role: markers, filename: assets/KR3er005_001-jc.markers.yaml, hash: 'sha256:886b1d5a2f9cad86d45dd71da6642aa1e3cfae5d09a0e74cf4c2332945f41e92'}
+  - {seq: 3, role: markers, filename: assets/KR3er005_003-jc.markers.yaml, hash: 'sha256:4a757f65e92e601282b697ec95f4645ba4d2324b95706bdb4fdc314186c29e61'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3er005_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 158
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3er005_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 4939
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3er005_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 1045
+  label: 緒論章第一
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er005_jc_001-d3d3
+    span:
+    - body
+    - 1045
+    - 1479
+  label: 六法兼施章第二
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er005_jc_001-d3d4
+    span:
+    - body
+    - 1479
+    - 2391
+  label: 脈訣章第三
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er005_jc_001-d3d5
+    span:
+    - body
+    - 2391
+    - 2879
+  label: 處方章第四
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er005_jc_001-d3d6
+    span:
+    - body
+    - 2879
+    - 4939
+  label: 家庭醫案章第五
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er005_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 6804
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3er005_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 1282
+  label: 懸壺醫案章第六
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er005_jc_003-d4d3
+    span:
+    - body
+    - 1282
+    - 3100
+  label: 藥性裁成章第七
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er005_jc_003-d4d4
+    span:
+    - body
+    - 3100
+    - 6360
+  label: 方訣無隱章第八
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er005_jc_003-d4d5
+    span:
+    - body
+    - 6360
+    - 6804
+  label: 同類勿藥章第九
+  type: section
+  level: 2
+hash: sha256:528f56f1412312de7a011d267885d40c1935d43323c7bbf62f392e4d7ba1079b
