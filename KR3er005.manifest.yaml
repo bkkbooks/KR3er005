@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3er005/v1
 canonical_location: https://kanripo.org/bkk/KR3er005/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 韓氏醫通
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3er005_000.yaml, hash: 'sha256:55ac0d37b1177b32d989bc7076849d1ab5dd8070f6648caa5aa1edc60d629ce8'}
-  - {seq: 1, filename: KR3er005_001.yaml, hash: 'sha256:e284c317ed7ebd5766a720328086930adee40957f25a1088a0a55a2e7e469126'}
-  - {seq: 3, filename: KR3er005_003.yaml, hash: 'sha256:6c884b4b18f3d95c09222e232d70beea989c2b59c83684a3e573f2a21181515e'}
+  - {seq: 0, filename: KR3er005_000.yaml, hash: 'sha256:66bff88d40d83c74bcfbf17bd975ed58da976bf1e9127603e4e1d46c1fa786c4'}
+  - {seq: 1, filename: KR3er005_001.yaml, hash: 'sha256:7bb93279ae2f83e94bb56b516f761c251c55b763e2e875235c58ac683ece8694'}
+  - {seq: 3, filename: KR3er005_003.yaml, hash: 'sha256:528db7255b13e564c978ac3809e6c593b816c0841c32ed36e7519a9b2e3c4969'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er005_000.markers.yaml, hash: 'sha256:aeefde0e8e2a9a257f80c74f4b60467defbad985b91cef20b9f5173821781b50'}
-  - {seq: 1, role: markers, filename: assets/KR3er005_001.markers.yaml, hash: 'sha256:3ba30a71459fae3546a3627879c67750878c946f05c3064a7ec26336f3948d73'}
-  - {seq: 3, role: markers, filename: assets/KR3er005_003.markers.yaml, hash: 'sha256:1770e1a26c1a1a7f4ca7a2579d883364d87839f1c1e8af293cb02cb26d460746'}
+  - {seq: 0, role: markers, filename: assets/KR3er005_000.markers.yaml, hash: 'sha256:249665a39bc9cc82f1158bf88c304b2bb5801dea7d4a2e22b947c62540f852e4'}
+  - {seq: 1, role: markers, filename: assets/KR3er005_001.markers.yaml, hash: 'sha256:21c861c549a1fea91c5341d747496cf486f12d9ef0c6062207c0a7aff9f7b497'}
+  - {seq: 3, role: markers, filename: assets/KR3er005_003.markers.yaml, hash: 'sha256:81b3856da2a7333ab27ff03af1139a16cde420949f7d7971b6f1bf3b1b78f83c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -145,4 +145,7 @@ table_of_contents:
   label: 同類勿藥章第九
   type: section
   level: 2
-hash: sha256:41489e0b7a90181dad9eea478ea458453ba2b05aa94d8bf814469fafc9667ff0
+hash: sha256:381b576f433637b1a6ba3a9331ef04e7f2270f59b6ec216bbfe1416cede6e631
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
