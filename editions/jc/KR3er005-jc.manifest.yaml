@@ -23,7 +23,7 @@ assets:
   markers:
   - {seq: 0, role: markers, filename: assets/KR3er005_000-jc.markers.yaml, hash: 'sha256:665aa3badf247a5eb1bc3365fb023886502594b6dd0a981cffede58dc9a321a0'}
   - {seq: 1, role: markers, filename: assets/KR3er005_001-jc.markers.yaml, hash: 'sha256:886b1d5a2f9cad86d45dd71da6642aa1e3cfae5d09a0e74cf4c2332945f41e92'}
-  - {seq: 3, role: markers, filename: assets/KR3er005_003-jc.markers.yaml, hash: 'sha256:4a757f65e92e601282b697ec95f4645ba4d2324b95706bdb4fdc314186c29e61'}
+  - {seq: 3, role: markers, filename: assets/KR3er005_003-jc.markers.yaml, hash: 'sha256:e974ebc723ea8a958c5bc8f57571120621b5a39cfa5889f3a2ca4fdce358f08a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -145,4 +145,4 @@ table_of_contents:
   label: 同類勿藥章第九
   type: section
   level: 2
-hash: sha256:528f56f1412312de7a011d267885d40c1935d43323c7bbf62f392e4d7ba1079b
+hash: sha256:084d0e916307679d760b215ccf05ed2459489408cc3db877793432182c8131e0
