@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR3er005/jc/v1/juan/0
 seq: 0
-front:
+body:
   text: 自序醫通草成幾欲焚去今年家兄命謂先君序集有效方手澤豈容勿傳乃補葺分九章凡九十五則釐為上下二卷讀且數過心動顏汗向兄不能語者久之而後語曰人有定壽醫善折之聖智不能加多也病有氣機醫每失之造化不容有鑿也兄謂弟誠能醫乎哉夫孔門學農圃者小之而老氏妄言罔象又奚醫之為也是編聊為醫之徹上徹下語而已爾嘉靖改元壬午六月朔飛霞子韓懋天爵自序
   hash: sha256:95484bdb139189158bf15a894e73f1300a1010777ab3b4e43a64199421ee0c63
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR3er005_jc_000-d2.h1s1}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 韓氏醫通
   edition:
@@ -15,4 +12,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3er005.xml
-hash: sha256:66bff88d40d83c74bcfbf17bd975ed58da976bf1e9127603e4e1d46c1fa786c4
+hash: sha256:eef8a0aceded473c483be3ffd2572c59192c6162e71356c00005cc7d6956d4d6

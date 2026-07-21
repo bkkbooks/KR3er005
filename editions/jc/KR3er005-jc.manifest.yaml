@@ -17,11 +17,11 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3er005_000-jc.yaml, hash: 'sha256:55ac0d37b1177b32d989bc7076849d1ab5dd8070f6648caa5aa1edc60d629ce8'}
+  - {seq: 0, filename: KR3er005_000-jc.yaml, hash: 'sha256:2ff8c9d6d42b0b27c6ded0bd8b091a36bf718b68a7594589d932a11c84de7e39'}
   - {seq: 1, filename: KR3er005_001-jc.yaml, hash: 'sha256:e284c317ed7ebd5766a720328086930adee40957f25a1088a0a55a2e7e469126'}
   - {seq: 3, filename: KR3er005_003-jc.yaml, hash: 'sha256:6c884b4b18f3d95c09222e232d70beea989c2b59c83684a3e573f2a21181515e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er005_000-jc.markers.yaml, hash: 'sha256:665aa3badf247a5eb1bc3365fb023886502594b6dd0a981cffede58dc9a321a0'}
+  - {seq: 0, role: markers, filename: assets/KR3er005_000-jc.markers.yaml, hash: 'sha256:9b99215609e923733fc05449926cc4a235b9d5559184539c9df0e86cb3de7671'}
   - {seq: 1, role: markers, filename: assets/KR3er005_001-jc.markers.yaml, hash: 'sha256:886b1d5a2f9cad86d45dd71da6642aa1e3cfae5d09a0e74cf4c2332945f41e92'}
   - {seq: 3, role: markers, filename: assets/KR3er005_003-jc.markers.yaml, hash: 'sha256:e974ebc723ea8a958c5bc8f57571120621b5a39cfa5889f3a2ca4fdce358f08a'}
 table_of_contents:
@@ -29,7 +29,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3er005_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 158
   label: 自序
@@ -145,4 +145,4 @@ table_of_contents:
   label: 同類勿藥章第九
   type: section
   level: 2
-hash: sha256:084d0e916307679d760b215ccf05ed2459489408cc3db877793432182c8131e0
+hash: sha256:7d3cd30ef2f1326b59bba10c8d242f886b103c34f7e8e4574500d51ef5dd4c52
